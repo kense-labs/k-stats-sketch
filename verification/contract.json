@@ -1,0 +1,8 @@
+{
+  "scope": "HyperLogLog 寄存器调和平均基数估计器，校验桶精度 p ∈ [2, 6] 并满足幂等性（重复键不增高寄存器值）。",
+  "domain": "桶精度 p、重复元素与独立元素集合共 24 组状态。",
+  "mutant": [
+    "    if precision < 2 || precision > 6 {",
+    "    if precision < 2 || precision >= 6 {"
+  ]
+}
