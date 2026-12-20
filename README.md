@@ -1,6 +1,6 @@
 # k-stats-sketch
 
-K1660 · 基数估计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1660 · 基数估计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 HyperLogLog 寄存器调和平均基数估计器，校验桶精度 p ∈ [2, 6] 并满足幂等性（重复键不增高寄存器值）。
 
@@ -11,7 +11,7 @@ HyperLogLog 寄存器调和平均基数估计器，校验桶精度 p ∈ [2, 6] 
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_sketch;`：
 
 ```sh
-k add kense-labs/k-stats-sketch --version "^0.1.0"
+k add kense-labs/k-stats-sketch --version "^0.1.1"
 k lock
 k audit
 ```
