@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_sketch_core;
 
 import std;
 

@@ -2,7 +2,7 @@ namespace stats_sketch;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_sketch_core;
 
 struct SketchResult {
     ok:           bool = false,
@@ -25,9 +25,9 @@ fn estimate_count(items: const i64[:], precision: i64) -> SketchResult {
     let mask = m - 1;
     var regs: i64[64] = [0; 64];
     for i in 0..items.len {
-        let h = core::mix64(items[i]);
+        let h = stats_sketch_core::mix64(items[i]);
         let bucket = h & mask;
-        let rho = core::rho_bits(h >> precision, 24);
+        let rho = stats_sketch_core::rho_bits(h >> precision, 24);
         if rho > regs[bucket] { regs[bucket] = rho; }
     }
     var inv_sum = 0.0;
