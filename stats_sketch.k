@@ -12,12 +12,12 @@ struct SketchResult {
     estimate:     f64  = 0.0,
 }
 
-fn sketch_diagnostic(rc: i64) -> const u8[:] {
+inline fn sketch_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "precision must be in 2..6";
 }
 
-fn estimate_count(items: const i64[:], precision: i64) -> SketchResult {
+inline fn estimate_count(items: const i64[:], precision: i64) -> SketchResult {
     if precision < 2 || precision > 6 {
         return SketchResult { ok: false, rc: 1, .. };
     }
